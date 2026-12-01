@@ -1,7 +1,7 @@
 
 <h1 align="center">Hi there, I'm Mehdi Hadeli 👋</h1>
 
-Software Architect, AI Engineer, and OSS Contributor with 13+ years of experience designing and building scalable distributed systems, cloud-native applications, and modern software architectures. Passionate about AI engineering, exploring emerging technologies, experimenting with innovative tools and concepts, and turning ideas into practical solutions. Strong advocate of open source, continuous learning, and knowledge sharing through blogging, public speaking, and training.
+Software Architect, AI Engineer, and OSS Contributor with 10+ years of experience designing and building scalable distributed systems, cloud-native applications, and modern software architectures. Passionate about AI engineering, exploring emerging technologies, experimenting with innovative tools and concepts, and turning ideas into practical solutions. Strong advocate of open source, continuous learning, and knowledge sharing through blogging, public speaking, and training.
 
 <p align="center"> 
  <a href="https://mehdihadeli.com" alt="mehdi hadeli's blog">
