@@ -106,6 +106,8 @@ Software Architect, AI Engineer, and OSS Contributor with 10+ years of experienc
 - 🎬 [mehdihadeli/movie-search-application](https://github.com/mehdihadeli/movie-search-application): A simple movie search app, built with .Net 9, Vertical Slice Architecture and using TMDB APIs and YouTube APIs for searching and details of the movies.
 
 <h2 align="center">🚀 Activities</h2>
-<p align="center">
-  <a href="#" alt="mehdi hadeli's github stats"><img src="https://github-readme-stats.vercel.app/api?username=mehdihadeli" /></a>
-</p>
+<div align="center">
+  <img loading="lazy" src="https://github-stats-extended.vercel.app/api?username=mehdihadeli&show_icons=true&theme=theme_light" height="150" alt="stats graph" />
+  <img loading="lazy" src="https://github-stats-extended.vercel.app/api/top-langs?username=mehdihadeli&layout=compact&card_width=320&langs_count=6&theme=theme_light" height="150" alt="languages graph" />
+</div>
+
